@@ -1,0 +1,6 @@
+pandas=2.2.1
+flask==2.3.3
+flask-cors==3.0.10
+langchain==0.1.20
+langchain-community==0.0.30
+faiss-cpu==1.7.4

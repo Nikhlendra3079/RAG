@@ -1,0 +1,50 @@
+2025-08-04 01:58:23,442 WARNING: * Debugger is active!
+2025-08-04 01:58:23,447 INFO: * Debugger PIN: 114-414-487
+2025-08-04 02:01:17,957 INFO:Loading faiss with AVX2 support.
+2025-08-04 02:01:17,957 INFO:Could not load library with AVX2 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx2'")
+2025-08-04 02:01:17,958 INFO:Loading faiss.
+2025-08-04 02:01:17,995 INFO:Successfully loaded faiss.
+2025-08-04 02:01:18,040 INFO:127.0.0.1 - - [04/Aug/2025 02:01:18] "POST /upload HTTP/1.1" 200 -
+2025-08-04 02:01:43,938 INFO:127.0.0.1 - - [04/Aug/2025 02:01:43] "OPTIONS /query HTTP/1.1" 200 -
+2025-08-04 02:01:44,254 INFO:127.0.0.1 - - [04/Aug/2025 02:01:44] "[31m[1mPOST /query HTTP/1.1[0m" 400 -
+2025-08-04 02:06:55,850 INFO:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-08-04 02:06:55,883 INFO:[33mPress CTRL+C to quit[0m
+2025-08-04 02:06:55,885 INFO: * Restarting with stat
+2025-08-04 02:07:00,012 WARNING: * Debugger is active!
+2025-08-04 02:07:00,019 INFO: * Debugger PIN: 114-414-487
+2025-08-04 02:08:04,392 INFO: * Detected change in 'C:\\Code\\RAG\\backend\\app.py', reloading
+2025-08-04 02:08:04,775 INFO: * Restarting with stat
+2025-08-04 02:08:08,868 WARNING: * Debugger is active!
+2025-08-04 02:08:08,874 INFO: * Debugger PIN: 114-414-487
+2025-08-04 02:08:20,679 INFO:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-08-04 02:08:20,679 INFO:[33mPress CTRL+C to quit[0m
+2025-08-04 02:08:20,680 INFO: * Restarting with stat
+2025-08-04 02:08:24,389 WARNING: * Debugger is active!
+2025-08-04 02:08:24,394 INFO: * Debugger PIN: 114-414-487
+2025-08-04 02:09:29,766 INFO: * Detected change in 'C:\\Code\\RAG\\backend\\app.py', reloading
+2025-08-04 02:09:30,164 INFO: * Restarting with stat
+2025-08-04 02:09:34,193 WARNING: * Debugger is active!
+2025-08-04 02:09:34,197 INFO: * Debugger PIN: 114-414-487
+2025-08-04 02:10:49,630 INFO: * Detected change in 'C:\\Code\\RAG\\backend\\app.py', reloading
+2025-08-04 02:10:50,127 INFO: * Restarting with stat
+2025-08-04 02:10:59,487 INFO:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-08-04 02:10:59,488 INFO:[33mPress CTRL+C to quit[0m
+2025-08-04 02:10:59,490 INFO: * Restarting with stat
+2025-08-04 02:11:03,200 WARNING: * Debugger is active!
+2025-08-04 02:11:03,205 INFO: * Debugger PIN: 114-414-487
+2025-08-04 02:11:10,264 INFO: * Detected change in 'C:\\Code\\RAG\\backend\\app.py', reloading
+2025-08-04 02:11:10,632 INFO: * Restarting with stat
+2025-08-04 02:11:14,800 WARNING: * Debugger is active!
+2025-08-04 02:11:14,806 INFO: * Debugger PIN: 114-414-487
+2025-08-04 02:12:06,627 INFO:Loading faiss with AVX2 support.
+2025-08-04 02:12:06,627 INFO:Could not load library with AVX2 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx2'")
+2025-08-04 02:12:06,627 INFO:Loading faiss.
+2025-08-04 02:12:06,666 INFO:Successfully loaded faiss.
+2025-08-04 02:12:06,678 INFO:127.0.0.1 - - [04/Aug/2025 02:12:06] "POST /upload HTTP/1.1" 200 -
+2025-08-04 02:12:13,996 INFO:127.0.0.1 - - [04/Aug/2025 02:12:13] "OPTIONS /query HTTP/1.1" 200 -
+2025-08-04 02:12:14,306 INFO:127.0.0.1 - - [04/Aug/2025 02:12:14] "[31m[1mPOST /query HTTP/1.1[0m" 400 -
